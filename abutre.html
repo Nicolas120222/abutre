@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Mensagem Central</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f0f0f0;
+        font-family: Arial, sans-serif;
+        transition: background-color 0.5s;
+    }
+
+    #mensagem {
+        font-size: 60px;
+        color: #333;
+        text-align: center;
+        animation: pulse 1.5s infinite alternate;
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); color: #333; }
+        100% { transform: scale(1.1); color: #555; }
+    }
+
+    @media (max-width: 500px) {
+        #mensagem {
+            font-size: 36px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div id="mensagem">olá</div>
+
+</body>
+</html>
